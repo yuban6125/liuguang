@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="16 16 76 76">
+  <defs>
+    <!-- Modern adaptive squircle icon mask with subtle edge border for both light & dark GitHub themes -->
+    <clipPath id="iconSquircle">
+      <rect x="16" y="16" width="76" height="76" rx="18" ry="18" />
+    </clipPath>
+    <clipPath id="amberCardClip">
+      <rect x="29" y="30" width="36" height="36" rx="5.5" ry="5.5" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#iconSquircle)">
+    <!-- Pure flat white background -->
+    <rect x="16" y="16" width="76" height="76" fill="#FFFFFF" />
+
+    <!-- Upper-left sunlit amber card -->
+    <rect x="29" y="30" width="36" height="36" rx="5.5" ry="5.5" fill="#FFC83D" />
+
+    <!-- Lower-right international coral card -->
+    <rect x="43" y="42" width="36" height="36" rx="5.5" ry="5.5" fill="#FF5C4B" />
+
+    <!-- Optical color-interaction overlap (warm tangerine intersection) -->
+    <g clip-path="url(#amberCardClip)">
+      <rect x="43" y="42" width="36" height="36" rx="5.5" ry="5.5" fill="#FF8C33" />
+    </g>
+
+    <!-- Pure white captured light disc dead-center in the overlapping heart -->
+    <circle cx="54" cy="54" r="5.2" fill="#FFFFFF" />
+  </g>
+
+  <!-- Subtle crisp hairline border so white icon stands out cleanly on light mode backgrounds too -->
+  <rect x="16.5" y="16.5" width="75" height="75" rx="17.5" ry="17.5" fill="none" stroke="#E4E4E7" stroke-width="1" />
+</svg>

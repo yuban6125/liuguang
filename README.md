@@ -1,13 +1,23 @@
-# 留光 (Liuguang)
+<div align="center">
+  <img src="./docs/icon.svg" width="116" height="116" alt="留光 App Icon" />
 
-> 将人生中的闪耀瞬间，铸造为可触摸、可翻转的 3D 全息典藏记忆卡。  
-> *Capture life's shining moments as interactive 3D holographic collector cards on Android.*
+  # 留光 (Liuguang)
 
-![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?logo=android&logoColor=white)
-![Language](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white)
-![UI](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
-![Version](https://img.shields.io/badge/Release-v2.0.0-FFB800)
-![License](https://img.shields.io/badge/License-MIT-F4F4F5)
+  **将人生中的闪耀瞬间，铸造为可触摸、可翻转的 3D 全息典藏记忆卡。**  
+  *Capture life's shining moments as interactive 3D holographic collector cards on Android.*
+
+  <p>
+    <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?logo=android&logoColor=white" alt="Platform" />
+    <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin" />
+    <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white" alt="Compose" />
+    <img src="https://img.shields.io/badge/Release-v2.0.0-FFB800" alt="Release" />
+    <img src="https://img.shields.io/badge/AI%20Generated-For%20Fun-FF5C4B" alt="AI Generated" />
+    <img src="https://img.shields.io/badge/License-MIT-F4F4F5" alt="License" />
+  </p>
+</div>
+
+> [!NOTE]
+> **声明 / Disclaimer**：本项目代码、图标与文档均由 **AI 辅助生成，仅供个人学习交流与娱乐把玩（AI-generated, for entertainment & learning purposes only）**，不涉及任何商业用途。
 
 ---
 
@@ -100,10 +110,11 @@ cd liuguang
 # 编译 Release 安装包 (macOS / Linux)
 ./gradlew assembleRelease
 ```
-编译产物位于 `app/build/outputs/apk/release/`；也可以直接前往仓库的 **Releases** 页面下载最新编译好的 `留光-v2.0.0.apk` 安装体验。
+编译产物位于 `app/build/outputs/apk/release/`；也可以直接前往仓库的 [**Releases**](https://github.com/yuban6125/liuguang/releases) 页面下载最新编译好的 `留光-v2.0.0.apk` 安装体验。
 
 ---
 
-## 开源协议
+## 说明与开源协议
 
-本项目基于 [MIT License](./LICENSE) 开源，欢迎 Star、Fork 与提交 Issue / PR 交流改进。
+- 本项目由 **AI 生成，仅供娱乐与技术学习交流**。
+- 基于 [MIT License](./LICENSE) 开源，欢迎 Star 与 Fork。
